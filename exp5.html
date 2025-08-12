@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reverse String</title>
+</head>
+<body>
+
+  <input id="inputString" type="text" placeholder="Enter text">
+  <button onclick="reverse()">Reverse</button>
+  <p id="result"></p>
+
+  <script>
+    function reverse() {
+      const str = document.getElementById('inputString').value;
+      const reversed = str.split('').reverse().join('');
+      document.getElementById('result').innerText = reversed;
+    }
+  </script>
+
+</body>
+</html>
